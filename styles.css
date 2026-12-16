@@ -446,3 +446,59 @@ footer p {
         font-size: 3rem;
     }
 }
+
+/* Touchstone 4: Animal Favorites Feature */
+
+#favorites-section {
+    background-color: var(--cream);
+    border: 2px solid var(--peach);
+    border-radius: 10px;
+    padding: 24px;
+}
+
+#favorites-list {
+    padding-left: 24px;
+    color: var(--brown);
+    font-weight: bold;
+}
+
+#favorites-count {
+    font-size: 1.3rem;
+    color: var(--brown);
+}
+
+.favorite-button {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    background-color: var(--cream);
+    color: var(--brown);
+    border: 2px solid var(--brown);
+}
+
+.favorite-button:hover {
+    background-color: var(--peach);
+    color: var(--charcoal);
+}
+
+.favorite-button.saved {
+    background-color: var(--peach);
+    color: var(--charcoal);
+}
+
+#clear-favorites {
+    margin-top: 15px;
+}
+
+/* Responsive favorites layout */
+
+@media screen and (min-width: 768px) {
+    #favorites-section {
+        flex: 1 1 100%;
+    }
+
+    .favorite-button {
+        width: auto;
+    }
+}
+
