@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gallery | Twin Cities Animal Rescue</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -39,6 +41,29 @@
                 can bring into your life.</p>
         </section>
 
+        <!-- Saved animal preferences -->
+        <section id="favorites-section">
+            <h2>My Favorite Animals</h2>
+
+            <p>Save the types of animals you are interested
+                in adopting. Your favorites will be remembered
+                when you return to this website.</p>
+
+            <p aria-live="polite">
+                <strong>Total Favorites:
+                    <span id="favorites-count">0</span>
+                </strong>
+            </p>
+
+            <ul id="favorites-list" aria-live="polite">
+                <li>No favorites selected yet.</li>
+            </ul>
+
+            <button type="button" id="clear-favorites">
+                Clear All Favorites
+            </button>
+        </section>
+
         <!-- Animal gallery -->
         <section>
             <h2>Meet Our Animals</h2>
@@ -52,12 +77,21 @@
                         Dogs bring companionship and joy to everyday life.
                     </figcaption>
                 </figure>
+
                 <h3>Dogs</h3>
+
                 <p>From playful adventures to quiet evenings
                     at home, dogs bring companionship,
                     loyalty and joy into our lives.</p>
 
                 <a href="about.html#contact">Ask About Dogs</a>
+
+                <button type="button"
+                        class="favorite-button"
+                        data-animal="Dogs"
+                        aria-pressed="false">
+                    &#9825; Save Dogs
+                </button>
             </article>
 
             <article>
@@ -66,11 +100,19 @@
                      width="300">
 
                 <h3>Cats</h3>
+
                 <p>Whether curious, playful or affectionate,
                     cats make wonderful companions for
                     many different households.</p>
 
                 <a href="about.html#contact">Ask About Cats</a>
+
+                <button type="button"
+                        class="favorite-button"
+                        data-animal="Cats"
+                        aria-pressed="false">
+                    &#9825; Save Cats
+                </button>
             </article>
 
             <article>
@@ -79,11 +121,21 @@
                      width="300">
 
                 <h3>Small Animals</h3>
+
                 <p>Small animals have big personalities.
                     Discover the joy of caring for a
                     smaller companion.</p>
 
-                <a href="about.html#contact">Ask About Small Animals</a>
+                <a href="about.html#contact">
+                    Ask About Small Animals
+                </a>
+
+                <button type="button"
+                        class="favorite-button"
+                        data-animal="Small Animals"
+                        aria-pressed="false">
+                    &#9825; Save Small Animals
+                </button>
             </article>
         </section>
 
@@ -105,7 +157,9 @@
                 Choose a companion whose needs fit your
                 lifestyle.</p>
 
-            <a href="about.html#contact">Contact Us About Adoption</a>
+            <a href="about.html#contact">
+                Contact Us About Adoption
+            </a>
         </section>
 
     </main>
@@ -113,6 +167,7 @@
     <!-- Website footer -->
     <footer>
         <h2>Stay Connected</h2>
+
         <form>
             <label for="newsletter-email">Email Address:</label>
             <input type="email" id="newsletter-email"
