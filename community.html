@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Get Involved | Twin Cities Animal Rescue</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -63,6 +65,74 @@
             </ul>
 
             <a href="about.html#contact">Volunteer With Us</a>
+
+            <!-- Interactive volunteer interest form -->
+            <h3>Volunteer Interest Form</h3>
+
+            <p>Tell us how you would like to help.
+                Your volunteer preference will be remembered
+                in your browser.</p>
+
+            <form id="volunteer-form" novalidate>
+
+                <label for="volunteer-name">Full Name:</label>
+                <input type="text"
+                       id="volunteer-name"
+                       name="volunteer-name"
+                       autocomplete="name"
+                       aria-describedby="name-error"
+                       required>
+
+                <p id="name-error"
+                   class="error-message"
+                   aria-live="polite"></p>
+
+                <label for="volunteer-email">Email Address:</label>
+                <input type="email"
+                       id="volunteer-email"
+                       name="volunteer-email"
+                       autocomplete="email"
+                       aria-describedby="email-error"
+                       required>
+
+                <p id="email-error"
+                   class="error-message"
+                   aria-live="polite"></p>
+
+                <label for="volunteer-interest">
+                    Volunteer Interest:
+                </label>
+
+                <select id="volunteer-interest"
+                        name="volunteer-interest">
+                    <option value="Animal Care">
+                        Animal Care
+                    </option>
+                    <option value="Adoption Events">
+                        Adoption Events
+                    </option>
+                    <option value="Organizing Donations">
+                        Organizing Donations
+                    </option>
+                    <option value="Community Outreach">
+                        Community Outreach
+                    </option>
+                </select>
+
+                <button type="submit">
+                    Save Volunteer Interest
+                </button>
+
+                <p id="volunteer-success"
+                   class="success-message"
+                   role="status"></p>
+
+            </form>
+
+            <p><small>This form saves your preference locally.
+                Please contact us to officially apply
+                as a volunteer.</small></p>
+
         </section>
 
         <!-- Fostering information -->
