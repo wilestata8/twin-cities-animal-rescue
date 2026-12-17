@@ -502,3 +502,67 @@ footer p {
     }
 }
 
+
+/* Touchstone 4: Volunteer Form Styling */
+
+#volunteer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: var(--cream);
+    border: 1px solid var(--peach);
+    border-radius: 10px;
+}
+
+#volunteer-form label {
+    font-weight: bold;
+    color: var(--brown);
+}
+
+#volunteer-form input,
+#volunteer-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid var(--brown);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: white;
+    color: var(--charcoal);
+}
+
+/* Validation error styling */
+
+#volunteer-form .invalid-field {
+    border: 2px solid #B91C1C;
+    background-color: #FFF1F1;
+}
+
+.error-message {
+    color: #B91C1C;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Successful validation feedback */
+
+.success-message {
+    color: #166534;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.error-message:empty,
+.success-message:empty {
+    display: none;
+}
+
+#volunteer-form button {
+    margin-top: 10px;
+    width: 100%;
+}
